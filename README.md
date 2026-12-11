@@ -1,5 +1,5 @@
 <h1 align="center">Olá, eu sou o Felipe Leonardo 👋</h1>
-<p align="center">Estudante de Sistemas de Informação · Desenvolvedor em formação</p>
+<p align="center">Automação de Marketing · Futuro Engenheiro de IA</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/felipe-leonardo-b331652a0/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
@@ -8,10 +8,10 @@
 
 ## Sobre mim
 
-- 🎓 Cursando **Sistemas de Informação**
-- 🏢 Formação técnica em **Administração** pelo SENAI
-- 💻 Estudando desenvolvimento de software, com foco em lógica de programação, back-end e web
-- 🎯 Em busca de oportunidades para crescer como desenvolvedor
+- 🎓 Estudante de **Sistemas de Informação**
+- ⚙️ Atuo com **automações de marketing**, integrando ferramentas e dados para escalar processos
+- 🤖 Em formação para atuar como **Engenheiro de IA**
+- 💻 Desenvolvo em Java, C, SQL e tecnologias web
 
 ## Tecnologias
 
